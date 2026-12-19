@@ -1,0 +1,16 @@
+# Dependencies
+backend/node_modules/
+node_modules/
+
+# Environment & local secrets
+backend/.env
+.env
+
+# Local version snapshots & backups (kept locally on machine)
+snapshots/
+backup/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log

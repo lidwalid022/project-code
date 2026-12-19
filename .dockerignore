@@ -1,0 +1,6 @@
+snapshots
+backup
+.vscode
+backend/node_modules
+*.bat
+.git
